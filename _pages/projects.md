@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Cybersecurity Analyst Projects - Fall 2026
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Cybersecurity portfolio projects developed throughout the Fall 2026 Semester
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [school/work, fun]
 horizontal: false
 ---
 
