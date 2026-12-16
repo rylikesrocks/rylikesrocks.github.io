@@ -9,9 +9,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>2410 5th Ave NW</p>
+    <p>Rochester, Minnesota 55901</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +26,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hello, my name is Rylan Braithwaite and I am an aspiring Network Security Analyst currently attending Rochester Community and Technical College. I have attended this college for two years, seeking to obtain my Associates in Science with a focus in Cybersecurity.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I have home lab experience through the COMP 2502 class I took in Fall 2026, which is what this portfolio website covers. Additionally, I have a home lab built and established through a Raspberry Pi & laptop and a locally hosted domain through Docker. I like to run VMs, host services, and gain networking experience from working on my home lab.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Through my college studies, I have gained experience in Wireshark logging, IOC and IOA analysis, Splunk querying, Triage management, as well as technical skills such as Java, metasploit, John the ripper, and various other tools. I aim to obtain my bachelors in Cybersecurity through WSU, and extend my career further by seeking a Security Analyst role.
+
+You can check out my [LinkedIn page](https://www.linkedin.com/in/rylan-braithwaite-758b5a41a/), or if you want to see what I am working on, check out my [Github](https://github.com/rylikesrocks), or follow me on [Indeed](https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage--homepage-frontend)
