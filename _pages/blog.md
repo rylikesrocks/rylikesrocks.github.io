@@ -1,7 +1,7 @@
 ---
 layout: default
-permalink: /blog/
-title: blog
+permalink: /career-artifacts/
+title: career artifacts
 nav: true
 nav_order: 1
 pagination:
