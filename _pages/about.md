@@ -6,9 +6,10 @@ subtitle: <a href='#'>Affiliations</a>. 2410 5th Ave NW. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: profile_pic.jpg
+  image_circular: true # crops the image to make it circular
   more_info: >
+    <p>Phone: 507-251-8071</p>
     <p>2410 5th Ave NW</p>
     <p>Rochester, Minnesota 55901</p>
 
