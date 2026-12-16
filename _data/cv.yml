@@ -1,189 +1,127 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Rylan Braithwaite
+  label: Aspiring Network Security Analyst
+  email: rylan.braithwaite@outlook.com
+  location: Rochester, MN
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Motivated and skilled student in analytical reasoning seeking to develop professional cybersecurity skills with a cybersecurity or network security analyst role that enhances current skills and teaches new ones. Developed experience with penetration testing tools such as Wireshark, IOC analysis tools, and more through home labs and college work. 
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
+    - network: Instagram
+      username: rylanbraithwaite
     - network: GitHub
-      username: example
+      username: rylikesrocks
     - network: LinkedIn
-      username: example
+      username: Rylan Braithwaite
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
+    street: 2410 5th Ave NW
+    city: Rochester
+    region: Minnesota
+    postalCode: MN 55901
     countryCode: US
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Rochester Community and Technical College
+        location: Minnesota, United States
+        url: https://www.rctc.edu/
+        area: Cybersecurity
+        studyType: AAS of Science
+        start_date: 2025
+        end_date: 2027
+        score: "3.7"
+        courses: "Cybersecurity Internship, Linux Operating Systems, Intro to Programming, Algorithms and Data Structures, Computer Architecture"
         highlights:
-          - Description 1.
-          - Description 2.
+          - Established connections with like minded peers.
+          - Developed a solid understanding of Computer Systems.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Minnesota Virtual Acadamy
+        location: Minnesota, United States
+        area: High School
+        studyType: High School Diploma
+        start_date: 2021
+        end_date: 2025
         highlights:
-          - Description 1.
-          - Description 2.
+          - Got to discover what I would want to do for a career.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Stride, Inc
+        position: Student Advisory Council
+        location: Houston, MN, USA
+        start_date: 2023
+        end_date: 2023
+        summary: ​​Developed collaboration and technical skills with like-minded peers in a corporate environment through developing marketing campaigns.​ 
         highlights:
-          - Relativity
-          - Description 2.
+          - Working with peers from the same environment.
+          - Established marketing and corporate fundamentals.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Chick Fil A
+        position: Delivery Driver
+        location: Rochester, MN, USA
+        start_date: 2025
+        end_date: 2026
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
+          - Coordinated with team members in a fast-paced environment.
+          - Established leadership and effective communication skills.
+          
     Skills:
-      - name: Physics
-        level: Master
+      - name: Cybersecurity Analysis
+        level: Intermediate
         icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "Cybersecurity, IOA Analysis, IOC Analysis, Triage, MITRE, Malware Analysis, Help Desk, Security Analyst, Security Systems"
+        
+      - name: Programming
+        level: Expert
+        icon: fa-solid fa-hashtag
+        keywords: "Java, C++, C#, Bash, Python, Scripting, VsCode, Nano"
+
+      - name: Communications
+        level: Expert
+        icon: fa-solid fa-hashtag
+        keywords: "Leadership, Communications, Fast Paced, Effective Communication, Organization"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
       - name: English
         summary: "Fluent"
 
     Interests:
-      - name: Physics
+      - name: Computers and Computer Architecture
         icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "Computing, GPU, CPU, Troubleshooting, Hardware, Software, Circuits, Soldering, Computer Infrastructure"
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: CompTIA Network+
+        date: 2025-05-13
+        issuer: CompTIA Certifications
         icon: fa-solid fa-location-dot
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: CompTIA CySA+
+        date: In Progress
+        issuer: CompTIA Certifications
         icon: fa-solid fa-tag
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: Cisco CCNA
+        date: In Progress
+        issuer: Cisco
         icon: fa-solid fa-envelope
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: Cybersecurity Coursework
+        summary: Participated in coursework covering fundamentals of a Security Analyst role, including IOA and IOC analysis, Malware Analysis, Data Classification, and more
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Threat Intelligence Report
+          - Log Analysis
+          - Malware Analysis
+          - Vulnerability Assessment
+          - Remediation Plan
+          - Incident Response
+          - IR Simulation
+          - Data Classification
+        start_date: 2025-08-26
+        end_date: 2026-12-18
 
     References:
-      - name: Professor John Doe
+      - name: Doctor Matthew Spitzer
         icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+        reference: Cybersecurity professor for Fall 2026 semester, and main Cybersecurity connection in Rochester, Minnesota.
