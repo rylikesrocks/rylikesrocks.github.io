@@ -4,7 +4,6 @@ To use this template, and to give credit where credit is due, check out this rep
 
 https://github.com/alshedivat/al-folio
 
-
 Disclaimer:
 As it currently stands, (12/16/2026) I have a very minimal understanding of html, yaml, and CSS integration (basically building a website).
 Because of this, GitHub's Agent/Ai helped with a lot of the backbone and technical work of this project.
