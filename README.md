@@ -9,6 +9,6 @@ As it currently stands, (12/16/2026) I have a very minimal understanding of html
 Because of this, GitHub's Agent/Ai helped with a lot of the backbone and technical work of this project.
 It handled a lot of the code, re-linking of domains, html and yaml adaptation, and re-linking of files.
 Every bit of text on the website is my own implementation, meaning I went into the appropriate config file and put it there myself.
-Specifically Claude helped lay down the groundwork and explain where I could go to make the edits.
+Specifically Copilot helped lay down the groundwork and explain where I could go to make the edits.
 
 ALL of the work (projects presented in the website, career artifacts, and my resume) is my OWN work derived from my own research, labs, and simulations.
