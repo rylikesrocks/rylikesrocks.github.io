@@ -5,7 +5,7 @@ permalink: /projects/
 description: Cybersecurity portfolio projects developed throughout the Fall 2026 Semester
 nav: true
 nav_order: 3
-display_categories: [school/work, fun]
+display_categories: [work]
 horizontal: false
 ---
 

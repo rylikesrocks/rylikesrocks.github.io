@@ -14,13 +14,6 @@ cv:
     - network: LinkedIn
       username: Rylan Braithwaite
 
-  address:
-    street: 2410 5th Ave NW
-    city: Rochester
-    region: Minnesota
-    postalCode: MN 55901
-    countryCode: US
-
   sections:
     Education:
       - institution: Rochester Community and Technical College

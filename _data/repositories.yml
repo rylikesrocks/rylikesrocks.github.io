@@ -1,14 +1,12 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - rylikesrocks
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - rylikesrocks/rylikesrocks.github.io
+  - rylikesrocks/COMP_Algorithms_Projects_Assignments
+  - rylikesrocks/Cybersecurity-Internship-Portfolio
+  - rylikesrocks/hello-web-swing-ry
+  - rylikesrocks/Space-Invaders
+  - rylikesrocks/snake_game_rylikesrocks

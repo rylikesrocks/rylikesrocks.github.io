@@ -2,16 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. 2410 5th Ave NW. Contacts. Motto. Etc.
+subtitle: Aspiring Network Security Analyst in Rochester, MN.
 
 profile:
   align: right
   image: profile_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Phone: 507-251-8071</p>
-    <p>2410 5th Ave NW</p>
-    <p>Rochester, Minnesota 55901</p>
+    <p>Rochester, MN</p>
+    <p>Please reach out through <a href="https://www.linkedin.com/in/rylan-braithwaite-758b5a41a/">LinkedIn</a> or <a href="https://profile.indeed.com/?hl=en_US&amp;co=US&amp;from=gnav-homepage--homepage-frontend">Indeed</a> to establish contact.</p>
 
 selected_papers: false
 social: true # includes social icons at the bottom of the page
