@@ -1,7 +1,7 @@
 ---
 layout: page
 title: project 4
-description: another without an image
+description: Vulnerability assessment report conducted from real data in a SOHO environment.
 img:
 importance: 3
 category: fun
