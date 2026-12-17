@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Cybersecurity Analyst Projects - Fall 2026
+title: projects
 permalink: /projects/
 description: Cybersecurity portfolio projects developed throughout the Fall 2026 Semester
 nav: true
